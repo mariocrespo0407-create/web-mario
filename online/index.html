@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RESET · Entrenamiento en casa adaptado a tu tiempo</title>
+<meta name="description" content="RESET: entrenamiento y nutrición a tu medida para madres y padres con poco tiempo. sesiones de 20 a 40 minutos adaptadas a tu tiempo, desde casa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{text-decoration:none}
+html{scroll-behavior:smooth}
+.wall{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media (max-width:700px){.wall{grid-template-columns:repeat(2,1fr)}}
+.wall img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:12px;border:1px solid #D4AF37}
+.fi{display:block;width:100%;box-sizing:border-box;margin-top:8px;background:#161616;border:1px solid #2A2A2A;border-radius:10px;padding:14px;color:#FFFFFF;font:inherit;font-size:16px;font-weight:400}
+.fi:focus{outline:2px solid #D4AF37;outline-offset:1px}
+.fi:user-invalid{border-color:#E5484D}
+details{border:1px solid #2A2A2A;border-radius:12px;background:#121212;margin-bottom:12px}
+details[open]{border-color:#D4AF37}
+summary{cursor:pointer;list-style:none;padding:18px 20px;font-weight:600;color:#FFFFFF;display:flex;justify-content:space-between;align-items:center;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:#D4AF37;font-size:26px;line-height:1}
+details[open] summary::after{content:"−"}
+summary:focus-visible{outline:2px solid #D4AF37;outline-offset:2px;border-radius:12px}
+.ans{margin:0;padding:0 20px 18px;color:#C9C9C9}
+.sw{position:relative}
+.vscr{--w:clamp(180px,50vw,300px);display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:32px calc(50% - var(--w) / 2);scrollbar-width:none}
+.vscr::-webkit-scrollbar{display:none}
+.v{flex:0 0 var(--w);margin-right:16px;scroll-snap-align:center;cursor:pointer;animation:vfoco linear both;animation-timeline:view(inline)}
+@keyframes vfoco{0%{transform:scale(.74)}50%{transform:scale(1)}100%{transform:scale(.74)}}
+.vf{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #D4AF37;background:linear-gradient(160deg,#242424,#0f0f0f);display:flex;align-items:center;justify-content:center}
+.vf iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vov{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(11,11,11,.5),rgba(11,11,11,.88));animation:vov linear both;animation-timeline:view(inline)}
+@keyframes vov{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
+.vi{text-align:center;margin:14px 0 0;animation:vinfo linear both;animation-timeline:view(inline)}
+@keyframes vinfo{0%{opacity:0}38%{opacity:0}50%{opacity:1}62%{opacity:0}100%{opacity:0}}
+.arr{position:absolute;top:42%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;background:#0B0B0B;border:1px solid #D4AF37;color:#D4AF37;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:2;padding:0}
+.arr:hover{background:#D4AF37;color:#0B0B0B}
+.arr:focus-visible{outline:2px solid #FFFFFF;outline-offset:2px}
+.prev{left:16px}
+.next{right:16px}
+@media (max-width:600px){.arr{width:40px;height:40px}.prev{left:6px}.next{right:6px}}
+.tl{position:relative}
+.tl::before{content:"";position:absolute;left:25px;top:26px;bottom:60px;width:2px;background:linear-gradient(#D4AF37,#2A2A2A)}
+.st{position:relative;display:flex;gap:22px;margin-bottom:36px}
+</style>
+</head>
+<body>
+<div style="background:#0B0B0B;color:#F2F2F2;font-family:Inter,Arial,sans-serif;line-height:1.6;box-sizing:border-box">
+
+<section style="max-width:1100px;margin:0 auto;padding:64px 24px 56px">
+<div style="display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:center">
+<div style="flex:1 1 420px;max-width:560px">
+<p style="margin:0 0 16px;color:#D4AF37;font-weight:600;letter-spacing:2px;font-size:14px">RESET · PARA MADRES Y PADRES CON POCO TIEMPO</p>
+<h1 style="margin:0 0 28px;font-family:'Playfair Display',Georgia,serif;font-size:46px;line-height:1.15;color:#FFFFFF">Recupera tu cuerpo y tu energía.<br><span style="color:#D4AF37">Y vuelve a disfrutar de tus hijos.</span></h1>
+<a href="#aplicar" style="display:inline-block;background:#D4AF37;color:#0B0B0B;font-weight:600;font-size:18px;padding:16px 32px;border-radius:8px">Quiero mi cambio</a>
+</div>
+<img src="img/mario.jpg" alt="Mario Crespo, entrenador personal" style="flex:0 1 340px;width:340px;max-width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:16px;border:2px solid #D4AF37">
+</div>
+</section>
+
+<section style="padding:64px 0">
+<div style="max-width:1000px;margin:0 auto;padding:0 24px"><h2 style="margin:0 0 12px;font-family:'Playfair Display',Georgia,serif;font-size:34px;line-height:1.2;text-align:center;color:#FFFFFF">Escúchalos tú mismo</h2><p style="margin:0 auto 32px;max-width:560px;text-align:center;color:#C9C9C9">Personas reales cuentan su experiencia con RESET.</p></div>
+<div class="sw"><button class="arr prev" id="vprev" aria-label="Vídeo anterior"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><div class="vscr"><div class="v" data-yt="YTDF7RuT80w"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">Carmen, 35 años</strong><br><span style="color:#D4AF37">Recuperó su cuerpo tras un accidente</span></p></div><div class="v" data-yt="yChGsvlG3uQ"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">Ana, 44 años</strong><br><span style="color:#D4AF37">Jornadas largas y poco tiempo</span></p></div><div class="v" data-yt="39MFGH_WX3g"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">Teresa, 40 años</strong><br><span style="color:#D4AF37">Madre de 1 niño</span></p></div><div class="v" data-yt="QsskFE_DwpI"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">Nathalia, 55 años</strong><br><span style="color:#D4AF37">Madre de 2 hijas</span></p></div><div class="v" data-yt="iHyN-Rtjqu4"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">Maribel, 50 años</strong><br><span style="color:#D4AF37">Autónoma y madre de 1 hija</span></p></div><div class="v" data-yt="VbQxMjpVUr0"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">Ana, 45 años</strong><br><span style="color:#D4AF37">Madre de 3 niños y 3 niñas</span></p></div><div class="v" data-yt="YD5O3WIRKfI"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">Mer, 36 años</strong><br><span style="color:#D4AF37">Madre de 1 niña</span></p></div><div class="v" data-yt="7a0ivea57fU"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">Alejandra, 50 años</strong><br><span style="color:#D4AF37">Trabaja a tiempo completo</span></p></div><div class="v" data-yt="0uEldYBUDFA"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">María, 50 años</strong><br><span style="color:#D4AF37">Madre de 3 niños y 5 niñas</span></p></div><div class="v" data-yt="YTDF7RuT80w"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">Carmen, 35 años</strong><br><span style="color:#D4AF37">Recuperó su cuerpo tras un accidente</span></p></div><div class="v" data-yt="yChGsvlG3uQ"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">Ana, 44 años</strong><br><span style="color:#D4AF37">Jornadas largas y poco tiempo</span></p></div><div class="v" data-yt="39MFGH_WX3g"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">Teresa, 40 años</strong><br><span style="color:#D4AF37">Madre de 1 niño</span></p></div><div class="v" data-yt="QsskFE_DwpI"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">Nathalia, 55 años</strong><br><span style="color:#D4AF37">Madre de 2 hijas</span></p></div><div class="v" data-yt="iHyN-Rtjqu4"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">Maribel, 50 años</strong><br><span style="color:#D4AF37">Autónoma y madre de 1 hija</span></p></div><div class="v" data-yt="VbQxMjpVUr0"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">Ana, 45 años</strong><br><span style="color:#D4AF37">Madre de 3 niños y 3 niñas</span></p></div><div class="v" data-yt="YD5O3WIRKfI"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">Mer, 36 años</strong><br><span style="color:#D4AF37">Madre de 1 niña</span></p></div><div class="v" data-yt="7a0ivea57fU"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">Alejandra, 50 años</strong><br><span style="color:#D4AF37">Trabaja a tiempo completo</span></p></div><div class="v" data-yt="0uEldYBUDFA"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">María, 50 años</strong><br><span style="color:#D4AF37">Madre de 3 niños y 5 niñas</span></p></div><div class="v" data-yt="YTDF7RuT80w"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">Carmen, 35 años</strong><br><span style="color:#D4AF37">Recuperó su cuerpo tras un accidente</span></p></div><div class="v" data-yt="yChGsvlG3uQ"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">Ana, 44 años</strong><br><span style="color:#D4AF37">Jornadas largas y poco tiempo</span></p></div><div class="v" data-yt="39MFGH_WX3g"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">Teresa, 40 años</strong><br><span style="color:#D4AF37">Madre de 1 niño</span></p></div><div class="v" data-yt="QsskFE_DwpI"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">Nathalia, 55 años</strong><br><span style="color:#D4AF37">Madre de 2 hijas</span></p></div><div class="v" data-yt="iHyN-Rtjqu4"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">Maribel, 50 años</strong><br><span style="color:#D4AF37">Autónoma y madre de 1 hija</span></p></div><div class="v" data-yt="VbQxMjpVUr0"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">Ana, 45 años</strong><br><span style="color:#D4AF37">Madre de 3 niños y 3 niñas</span></p></div><div class="v" data-yt="YD5O3WIRKfI"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">Mer, 36 años</strong><br><span style="color:#D4AF37">Madre de 1 niña</span></p></div><div class="v" data-yt="7a0ivea57fU"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">Alejandra, 50 años</strong><br><span style="color:#D4AF37">Trabaja a tiempo completo</span></p></div><div class="v" data-yt="0uEldYBUDFA"><div class="vf"><svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true" style="position:relative;z-index:1"><circle cx="34" cy="34" r="33" fill="#D4AF37"/><path d="M27 21l22 13-22 13z" fill="#0B0B0B"/></svg><div class="vov"></div></div><p class="vi"><strong style="color:#FFFFFF;font-size:18px">María, 50 años</strong><br><span style="color:#D4AF37">Madre de 3 niños y 5 niñas</span></p></div></div><button class="arr next" id="vnext" aria-label="Vídeo siguiente"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+</section>
+
+<section style="background:#121212;padding:72px 24px">
+<div style="max-width:720px;margin:0 auto">
+<p style="margin:0 0 8px;text-align:center;color:#D4AF37;font-weight:600;letter-spacing:2px;font-size:14px">TU CAMINO CON RESET</p>
+<h2 style="margin:0 0 32px;font-family:'Playfair Display',Georgia,serif;font-size:34px;line-height:1.2;text-align:center;color:#FFFFFF">Cómo funciona</h2>
+<div class="tl">
+<div class="st"><div style="flex:0 0 auto;width:52px;height:52px;border-radius:50%;background:#D4AF37;color:#0B0B0B;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:26px;display:flex;align-items:center;justify-content:center;position:relative;z-index:1">1</div><div><h3 style="margin:2px 0 6px;font-family:'Playfair Display',Georgia,serif;font-size:22px;color:#FFFFFF">Rellenas el formulario</h3><p style="margin:0;color:#C9C9C9">Solo dos minutos.</p></div></div>
+<div class="st"><div style="flex:0 0 auto;width:52px;height:52px;border-radius:50%;background:#D4AF37;color:#0B0B0B;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:26px;display:flex;align-items:center;justify-content:center;position:relative;z-index:1">2</div><div><h3 style="margin:2px 0 6px;font-family:'Playfair Display',Georgia,serif;font-size:22px;color:#FFFFFF">Hablamos</h3><p style="margin:0;color:#C9C9C9">Analizo tu caso por WhatsApp.</p></div></div>
+<div class="st"><div style="flex:0 0 auto;width:52px;height:52px;border-radius:50%;background:#D4AF37;color:#0B0B0B;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:26px;display:flex;align-items:center;justify-content:center;position:relative;z-index:1">3</div><div><h3 style="margin:2px 0 6px;font-family:'Playfair Display',Georgia,serif;font-size:22px;color:#FFFFFF">Recibes tu plan</h3><p style="margin:0;color:#C9C9C9">En 3 días, entrenamiento y nutrición a tu medida.</p></div></div>
+<div class="st"><div style="flex:0 0 auto;width:52px;height:52px;border-radius:50%;background:#D4AF37;color:#0B0B0B;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:26px;display:flex;align-items:center;justify-content:center;position:relative;z-index:1">4</div><div><h3 style="margin:2px 0 6px;font-family:'Playfair Display',Georgia,serif;font-size:22px;color:#FFFFFF">Entrenas con mi apoyo</h3><p style="margin:0;color:#C9C9C9">Seguimiento constante y ajustes.</p></div></div>
+</div>
+<div style="text-align:center;margin-top:12px"><a href="#aplicar" style="display:inline-block;background:#D4AF37;color:#0B0B0B;font-weight:600;font-size:18px;padding:16px 32px;border-radius:8px">Quiero empezar mi RESET</a></div>
+</div>
+</section>
+
+<section style="background:#0B0B0B;padding:64px 24px">
+<div style="max-width:1000px;margin:0 auto">
+<h2 style="margin:0 0 32px;font-family:'Playfair Display',Georgia,serif;font-size:34px;line-height:1.2;text-align:center;color:#FFFFFF">Resultados reales</h2>
+<div class="wall"><img src="img/u_resultado1.jpg" alt="Resultado de un cliente, antes y después" loading="lazy"><img src="img/u_resultado4.jpg" alt="Resultado de un cliente, antes y después" loading="lazy"><img src="img/u_hombre2.jpg" alt="Resultado de un cliente, antes y después" loading="lazy"><img src="img/u_resultado9.jpg" alt="Resultado de un cliente, antes y después" loading="lazy"></div>
+</div>
+</section>
+
+<section style="background:#121212;padding:64px 24px">
+<div style="max-width:1000px;margin:0 auto">
+<h2 style="margin:0 0 12px;font-family:'Playfair Display',Georgia,serif;font-size:34px;line-height:1.2;text-align:center;color:#FFFFFF">En qué consiste RESET</h2><p style="margin:0 auto 32px;max-width:560px;text-align:center;color:#C9C9C9">Entrenamiento y nutrición a tu medida, desde casa y con tu tiempo. Funciona si te comprometes.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px">
+<div style="background:#161616;border:1px solid #2A2A2A;border-top:3px solid #D4AF37;border-radius:12px;padding:28px 24px"><h3 style="margin:0 0 10px;font-family:'Playfair Display',Georgia,serif;font-size:22px;color:#FFFFFF">Entrenamiento a tu medida</h3><p style="margin:0;color:#C9C9C9">Se personaliza al tiempo del que dispongas, incluso con sesiones de solo 15 minutos. Desde casa y con lo que tengas.</p></div>
+<div style="background:#161616;border:1px solid #2A2A2A;border-top:3px solid #D4AF37;border-radius:12px;padding:28px 24px"><h3 style="margin:0 0 10px;font-family:'Playfair Display',Georgia,serif;font-size:22px;color:#FFFFFF">Nutrición realista</h3><p style="margin:0;color:#C9C9C9">Una pauta sencilla, hecha para ti y para tu día a día: sin pasar hambre, sin dietas extremas y con comidas fáciles de preparar, para perder grasa y ganar energía.</p></div>
+<div style="background:#161616;border:1px solid #D4AF37;border-top:3px solid #D4AF37;border-radius:12px;padding:28px 24px"><p style="margin:0 0 8px;color:#D4AF37;font-size:12px;font-weight:600;letter-spacing:1.5px">LO MÁS IMPORTANTE</p><h3 style="margin:0 0 10px;font-family:'Playfair Display',Georgia,serif;font-size:22px;color:#FFFFFF">Seguimiento personal</h3><p style="margin:0;color:#C9C9C9">Estoy a tu lado durante todo el camino y ajusto tu plan siempre que haga falta, para que entrenar y comer sea cada día lo más sencillo posible y puedas conseguir un buen cambio físico.</p></div>
+</div>
+</div>
+</section>
+
+<section style="background:#0B0B0B;padding:64px 24px">
+<div style="max-width:1000px;margin:0 auto">
+<h2 style="margin:0 0 32px;font-family:'Playfair Display',Georgia,serif;font-size:34px;line-height:1.2;text-align:center;color:#FFFFFF">Más resultados</h2>
+<div class="wall"><img src="img/u_resultado3.jpg" alt="Resultado de un cliente, antes y después" loading="lazy"><img src="img/u_resultado7.jpg" alt="Resultado de un cliente, antes y después" loading="lazy"><img src="img/u_hombre1.jpg" alt="Resultado de un cliente, antes y después" loading="lazy"><img src="img/u_resultado10.jpg" alt="Resultado de un cliente, antes y después" loading="lazy"></div>
+</div>
+</section>
+
+<section style="background:#121212;padding:64px 24px">
+<div style="max-width:760px;margin:0 auto;text-align:center">
+<h2 style="margin:0 0 32px;font-family:'Playfair Display',Georgia,serif;font-size:34px;line-height:1.2;text-align:center;color:#FFFFFF">¿Cuándo fue la última vez que pensaste en ti?</h2>
+<p style="margin:0 0 16px;color:#C9C9C9;font-size:18px">Entre el trabajo, los niños y la casa, tú eres lo último. Llegas sin energía y te dices que mañana empiezas. No es falta de voluntad: es falta de un plan para tu vida real.</p>
+<p style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:26px;color:#D4AF37">RESET es ese plan.</p>
+</div>
+</section>
+
+<section id="aplicar" style="padding:72px 24px">
+<div style="max-width:620px;margin:0 auto">
+<h2 style="margin:0 0 12px;font-family:'Playfair Display',Georgia,serif;font-size:34px;line-height:1.2;text-align:center;color:#FFFFFF">Solicita tu plaza en RESET</h2><p style="margin:0 auto 32px;max-width:560px;text-align:center;color:#C9C9C9">Rellena el formulario y analizo tu caso.</p>
+<div style="background:#121212;border:1px solid #D4AF37;border-radius:16px;padding:32px 28px">
+<p style="margin:0 0 24px;padding:14px 16px;border-left:3px solid #D4AF37;background:#161616;border-radius:6px;color:#F2F2F2;font-size:15px"><strong>Importante:</strong> RESET solo funciona si te comprometes. Si buscas magia, no lo rellenes.</p>
+<form id="f" style="text-align:left">
+<label style="display:block;margin:0 0 18px;color:#FFFFFF;font-weight:600;font-size:15px">Tu nombre<input class="fi" type="text" name="nombre" required autocomplete="given-name"></label>
+<label style="display:block;margin:0 0 18px;color:#FFFFFF;font-weight:600;font-size:15px">Tu WhatsApp<input class="fi" type="tel" inputmode="tel" name="tel" required autocomplete="tel" placeholder="612 345 678"></label>
+<label style="display:block;margin:0 0 18px;color:#FFFFFF;font-weight:600;font-size:15px">¿Cuál es tu objetivo?<select class="fi" name="objetivo" required><option value="">Elige una opción</option><option>Recuperar mi energía</option><option>Perder grasa</option><option>Tonificar mi cuerpo</option><option>Todo lo anterior</option></select></label>
+<label style="display:block;margin:0 0 18px;color:#FFFFFF;font-weight:600;font-size:15px">¿Cuánto tiempo puedes dedicar al día?<select class="fi" name="dias" required><option value="">Elige una opción</option><option>Menos de 15 minutos</option><option>De 15 a 30 minutos</option><option>Más de 30 minutos</option><option>Aún no lo sé</option></select></label>
+<label style="display:block;margin:0 0 18px;color:#FFFFFF;font-weight:600;font-size:15px">¿Qué te ha frenado hasta ahora? (opcional)<textarea class="fi" name="freno" rows="3"></textarea></label>
+<label style="display:flex;gap:10px;align-items:flex-start;margin:0 0 22px;color:#C9C9C9;font-size:14px"><input type="checkbox" name="ok" required style="margin-top:4px;width:18px;height:18px;accent-color:#D4AF37"><span>He leído y acepto la <a href="#privacidad" style="color:#D4AF37">política de privacidad</a>.</span></label>
+<button type="submit" style="width:100%;background:#D4AF37;color:#0B0B0B;font-weight:600;font-size:18px;padding:16px;border:0;border-radius:8px;cursor:pointer">Quiero que analices mi caso</button>
+<p style="margin:14px 0 0;text-align:center;color:#A8A8A8;font-size:13px">Al enviar se abrirá WhatsApp con tu solicitud lista para mandármela.</p>
+</form>
+</div>
+</div>
+</section>
+
+<section style="max-width:760px;margin:0 auto;padding:64px 24px 24px">
+<h2 style="margin:0 0 32px;font-family:'Playfair Display',Georgia,serif;font-size:34px;line-height:1.2;text-align:center;color:#FFFFFF">Preguntas frecuentes</h2>
+<details><summary>No tengo tiempo, ¿me sirve?</summary><p class="ans">Sí. Tu entrenamiento es personalizado y se adapta al tiempo que tengas, aunque sean solo 15 minutos al día. Siempre sencillo y hecho para ti.</p></details><details><summary>Llevo tiempo sin entrenar, ¿puedo empezar?</summary><p class="ans">Sí. Parto de tu nivel y lo ajustamos. Si tienes alguna lesión o condición médica, cuéntamelo y consúltalo con tu médico.</p></details><details><summary>¿Necesito material?</summary><p class="ans">No. Uso lo que tengas: botellas, mochila con libros, mancuernas, bandas o kettlebell.</p></details><details><summary>¿Para quién no es RESET?</summary><p class="ans">Para quien busca magia o no quiere comprometerse. Funciona si sigues tu plan y estás en contacto conmigo.</p></details><details><summary>¿Cuándo recibo mi plan?</summary><p class="ans">En un máximo de 3 días desde que empiezas y rellenas el cuestionario.</p></details><details><summary>¿Cuánto cuesta?</summary><p class="ans">Te lo cuento al analizar tu caso, sin compromiso.</p></details><details><summary>¿Puedo cancelar?</summary><p class="ans">Antes de contratar te explico las condiciones de cancelación y desistimiento, como marca la ley, para que lo tengas todo claro.</p></details><details><summary>¿Hay garantía de resultados?</summary><p class="ans">No se pueden garantizar si no sigues el plan. Pero si lo sigues y estás en contacto constante conmigo, conseguirlos es mucho más sencillo.</p></details>
+</section>
+
+<section id="privacidad" style="max-width:760px;margin:0 auto;padding:0 24px 56px">
+<details><summary>Política de privacidad</summary><div class="ans" style="font-size:14px">
+<p style="margin:0 0 10px"><strong>Responsable:</strong> Mario Crespo Cedena. Contacto: mcrespocedena@gmail.com</p>
+<p style="margin:0 0 10px"><strong>Datos que recogemos:</strong> tu nombre, tu teléfono, tu objetivo, los días que puedes entrenar y lo que quieras contarme.</p>
+<p style="margin:0 0 10px"><strong>Finalidad:</strong> contactarte y analizar tu solicitud de RESET.</p>
+<p style="margin:0 0 10px"><strong>Base legal:</strong> tu consentimiento al enviar el formulario (RGPD y LOPDGDD).</p>
+<p style="margin:0 0 10px"><strong>Conservación:</strong> mientras gestionamos tu solicitud y no pidas su supresión.</p>
+<p style="margin:0 0 10px"><strong>Destinatarios:</strong> la solicitud se envía por WhatsApp desde tu propio dispositivo. No cedo tus datos a terceros para otros fines.</p>
+<p style="margin:0 0 10px"><strong>Vídeos:</strong> las portadas se cargan desde servidores de YouTube (Google) y, al reproducir un vídeo, se usa el reproductor de YouTube en modo de privacidad ampliada.</p>
+<p style="margin:0"><strong>Tus derechos:</strong> acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo al correo anterior. También puedes reclamar ante la Agencia Española de Protección de Datos (www.aepd.es).</p>
+</div></details>
+</section>
+
+<footer style="padding:32px 24px;text-align:center;border-top:1px solid #2A2A2A;color:#A8A8A8;font-size:14px">Mario Crespo Cedena · Entrenador personal · Madrid</footer>
+</div>
+<script>
+(function(){
+function normTel(v){
+var s=(v||'').trim();
+if(!/^[+]?[0-9 .\-()]+$/.test(s)){return null;}
+var plus=/^\(?\+/.test(s);
+var d=s.replace(/\D/g,'');
+if(d.indexOf('00')===0){d=d.slice(2);plus=true;}
+if(d.length===11&&d.indexOf('34')===0){d=d.slice(2);plus=false;}
+if(/^[6-9][0-9]{8}$/.test(d)){return{es:d};}
+if(plus&&d.indexOf('34')!==0&&d.length>=8&&d.length<=15){return{intl:'+'+d};}
+return null;
+}
+var f=document.getElementById('f');
+var tel=f.elements['tel'];
+function validate(){
+var r=normTel(tel.value);
+tel.setCustomValidity(r||!tel.value.trim()?'':'Escribe un teléfono válido, por ejemplo 612 345 678 o +34 612 345 678');
+return r;
+}
+tel.addEventListener('input',function(){tel.setCustomValidity('');});
+tel.addEventListener('blur',validate);
+f.addEventListener('submit',function(e){
+e.preventDefault();
+var r=validate();
+if(!r){tel.reportValidity();return;}
+var num=r.es?'+34 '+r.es.slice(0,3)+' '+r.es.slice(3,6)+' '+r.es.slice(6):r.intl;
+var d=new FormData(f);
+var t='Hola Mario, soy '+d.get('nombre')+'. Quiero solicitar plaza en RESET.\nObjetivo: '+d.get('objetivo')+'\nTiempo al día: '+d.get('dias')+'\nTeléfono: '+num+(d.get('freno')?'\nMe ha frenado: '+d.get('freno'):'');
+window.open('https://wa.me/34658727630?text='+encodeURIComponent(t),'_blank');
+});
+
+var vs=document.querySelector('.vscr');
+if(vs){
+function vp(){return vs.children[1].offsetLeft-vs.children[0].offsetLeft;}
+function vw(){return vs.children[9].offsetLeft-vs.children[0].offsetLeft;}
+vs.scrollLeft=vw();
+vs.querySelectorAll('.v').forEach(function(it){
+var id=it.getAttribute('data-yt');if(!id){return;}
+var vf=it.querySelector('.vf');
+var im=document.createElement('img');
+im.alt='';im.loading='lazy';
+im.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:cover';
+im.addEventListener('error',function(){if(im.getAttribute('data-f')){return;}im.setAttribute('data-f','1');im.style.transform='scale(1.3)';im.src='https://i.ytimg.com/vi/'+id+'/hqdefault.jpg';});
+im.src='https://i.ytimg.com/vi/'+id+'/oar2.jpg';
+vf.insertBefore(im,vf.firstChild);
+});
+vs.addEventListener('scroll',function(){var w=vw();if(vs.scrollLeft<w*0.5){vs.scrollLeft+=w;}else if(vs.scrollLeft>=w*1.5){vs.scrollLeft-=w;}});
+document.getElementById('vprev').addEventListener('click',function(){vs.scrollBy({left:-vp(),behavior:'smooth'});});
+document.getElementById('vnext').addEventListener('click',function(){vs.scrollBy({left:vp(),behavior:'smooth'});});
+vs.addEventListener('click',function(e){
+var it=e.target.closest('.v');if(!it){return;}
+var c=vs.getBoundingClientRect(),r=it.getBoundingClientRect();
+var diff=(r.left+r.width/2)-(c.left+c.width/2);
+if(Math.abs(diff)>40){vs.scrollBy({left:diff,behavior:'smooth'});return;}
+var id=it.getAttribute('data-yt'),vf=it.querySelector('.vf');
+if(id&&!vf.querySelector('iframe')){
+var fr=document.createElement('iframe');
+fr.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+fr.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+fr.allowFullscreen=true;
+fr.title='Testimonio en vídeo';
+vf.appendChild(fr);
+}
+});
+}
+})();
+</script>
+</body>
+</html>
