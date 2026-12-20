@@ -189,6 +189,23 @@ if(vs){
 function vp(){return vs.children[1].offsetLeft-vs.children[0].offsetLeft;}
 function vw(){return vs.children[9].offsetLeft-vs.children[0].offsetLeft;}
 vs.scrollLeft=vw();
+function stopOthers(keep){
+vs.querySelectorAll('.v').forEach(function(x){
+if(x===keep){return;}
+var f=x.querySelector('iframe');if(f){f.parentNode.removeChild(f);}
+var l=x.querySelector('.ld');if(l){l.parentNode.removeChild(l);}
+var p=x.querySelector('.vf svg');if(p){p.style.display='';}
+});
+}
+var vt;
+vs.addEventListener('scroll',function(){
+clearTimeout(vt);
+vt=setTimeout(function(){
+var c=vs.getBoundingClientRect(),best=null,bd=1e9;
+vs.querySelectorAll('.v').forEach(function(x){var r=x.getBoundingClientRect();var d=Math.abs((r.left+r.width/2)-(c.left+c.width/2));if(d<bd){bd=d;best=x;}});
+stopOthers(best);
+},250);
+});
 vs.querySelectorAll('.v').forEach(function(it){
 var id=it.getAttribute('data-yt');if(!id){return;}
 var vf=it.querySelector('.vf');
@@ -208,12 +225,18 @@ var c=vs.getBoundingClientRect(),r=it.getBoundingClientRect();
 var diff=(r.left+r.width/2)-(c.left+c.width/2);
 if(Math.abs(diff)>40){vs.scrollBy({left:diff,behavior:'smooth'});return;}
 var id=it.getAttribute('data-yt'),vf=it.querySelector('.vf');
+stopOthers(it);
 if(id&&!vf.querySelector('iframe')){
+var pl=vf.querySelector('svg');if(pl){pl.style.display='none';}
+var ld=document.createElement('span');ld.className='ld';ld.textContent='Cargando…';
+ld.style.cssText='position:absolute;left:0;right:0;top:50%;text-align:center;color:#D4AF37;font-weight:600;z-index:2';
+vf.appendChild(ld);
 var fr=document.createElement('iframe');
 fr.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&modestbranding=1&playsinline=1';
 fr.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
 fr.allowFullscreen=true;
 fr.title='Testimonio en vídeo';
+fr.addEventListener('load',function(){if(ld.parentNode){ld.parentNode.removeChild(ld);}});
 vf.appendChild(fr);
 }
 });
